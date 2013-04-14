@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2006/04/03 21:04:14.724.pas,C:\Documents and Settings\Marcius\Meus documentos\Borland Studio Projects\Unit1.pas=C:\Documents and Settings\Marcius\Desktop\OrgCD\Unit1.pas</Transaction>
+    <Transaction>2006/04/03 21:04:14.754.dfm,C:\Documents and Settings\Marcius\Meus documentos\Borland Studio Projects\Unit1.dfm=C:\Documents and Settings\Marcius\Desktop\OrgCD\Unit1.dfm</Transaction>
+    <Transaction>2006/04/03 21:04:24.548.bdsproj,C:\Documents and Settings\Marcius\Meus documentos\Borland Studio Projects\Project1.bdsproj=C:\Documents and Settings\Marcius\Desktop\OrgCD\OrgCD.bdsproj</Transaction>
+    <Transaction>2006/04/05 00:32:42.319.pas,C:\Documents and Settings\Marcius\Desktop\OrgCD\Unit2.pas=C:\Documents and Settings\Marcius\Desktop\Eco_CRC.pas</Transaction>
+    <Transaction>2006/04/05 00:35:38.252.pas,C:\Documents and Settings\Marcius\Desktop\Eco_CRC.pas=</Transaction>
+    <Transaction>2006/04/05 00:38:24.702.pas,C:\Documents and Settings\Marcius\Desktop\OrgCD\Unit2.pas=C:\Documents and Settings\Marcius\Desktop\CRC.pas</Transaction>
+  </Transactions>
+</BorlandProject>
